@@ -1,116 +1,216 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <link rel="icon" type="image/png" href="assets/favicon.png">
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ever Seen Depth | Business Process Automation</title>
-  <meta name="description" content="Ever Seen Depth builds software systems for business process automation, AI-assisted verification, and data-driven decision making." />
+  <title>Ever Seen Depth | Grow Your Business with AI</title>
+  <meta name="description" content="Grow your business with AI. Ever Seen Depth builds practical AI systems and custom websites end-to-end, so your business can grow with AI without needing an in-house tech team." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Ever Seen Depth | Grow Your Business with AI" />
+  <meta property="og:description" content="Grow your business with AI. Ever Seen Depth builds practical AI systems and custom websites end-to-end, so your business can grow with AI without needing an in-house tech team." />
+  <meta property="og:url" content="https://everseendepth.com/" />
+  <meta property="og:site_name" content="Ever Seen Depth" />
+  <meta property="og:image" content="https://everseendepth.com/assets/logo.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Ever Seen Depth | Grow Your Business with AI" />
+  <meta name="twitter:description" content="Grow your business with AI. Ever Seen Depth builds practical AI systems and custom websites end-to-end, so your business can grow with AI without needing an in-house tech team." />
+  <meta name="twitter:image" content="https://everseendepth.com/assets/logo.png" />
+  <link rel="canonical" href="https://everseendepth.com/" />
+  <meta name="theme-color" content="#ffffff" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <header class="navbar">
-    <div class="brand">Ever Seen Depth</div>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#focus">Current Focus</a>
-      <a href="#team">Team</a>
-      <a href="#contact" class="nav-button">Contact</a>
-    </nav>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Ever Seen Depth home">
+        <img src="assets/logo.png" alt="" class="brand-logo" width="34" height="40" />
+        <span class="brand-name">Ever Seen Depth</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Primary">
+        <a href="#products">Products</a>
+        <a href="#process">How We Work</a>
+        <a href="#team">Team</a>
+        <a href="#contact">Contact</a>
+        <a href="#contact" class="btn btn-primary btn-sm nav-cta">Get in Touch</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
+  <main id="main">
     <section class="hero">
-      <p class="eyebrow">Software • Automation • Analytics</p>
-      <h1>Building systems that help organisations verify, automate, and decide with better data.</h1>
-      <p class="hero-text">
-        Ever Seen Depth designs software solutions for business process automation,
-        AI-assisted verification, and data-driven operational improvement.
-      </p>
-      <div class="hero-actions">
-        <a href="#contact" class="primary-button">Get in touch</a>
-        <a href="#focus" class="secondary-button">View current project</a>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow mono">AI SYSTEMS · CUSTOM WEB ENGINEERING</p>
+          <h1>Grow your business with <span class="accent">AI.</span></h1>
+          <p class="hero-tagline mono">Powered by EverSeenDepth</p>
+          <p class="lead">Ever Seen Depth builds practical AI systems and custom websites end-to-end, so your business can grow with AI without needing an in-house tech team. Tell us what you need. We handle the rest.</p>
+          <div class="hero-actions">
+            <a href="#products" class="btn btn-primary">Explore Products</a>
+            <a href="#contact" class="btn btn-secondary">Talk to Our Team</a>
+          </div>
+        </div>
+        <aside class="overview" aria-label="What we offer at a glance">
+          <p class="overview-title mono">WHAT WE OFFER</p>
+          <ul class="overview-list">
+            <li>
+              <span class="overview-num mono">01</span>
+              <div><strong>Custom Website Builds</strong><span>Design to launch, handled for you</span></div>
+              <span class="badge badge-live mono">Available Now</span>
+            </li>
+            <li>
+              <span class="overview-num mono">02</span>
+              <div><strong>AI Receipt Verification</strong><span>Faster, clearer expense checks</span></div>
+              <span class="badge badge-dev mono">In Development</span>
+            </li>
+            <li>
+              <span class="overview-num mono">03</span>
+              <div><strong>Workflow Automation</strong><span>Built around how you work</span></div>
+              <span class="badge badge-consult mono">Consulting</span>
+            </li>
+          </ul>
+          <p class="overview-foot mono">Founder-led delivery · Strategy to launch</p>
+        </aside>
       </div>
     </section>
 
-    <section id="about" class="section">
-      <p class="section-label">What we do</p>
-      <h2>We turn manual business processes into structured, trackable software systems.</h2>
-      <div class="cards">
-        <article class="card">
-          <h3>Process Automation</h3>
-          <p>Mapping repetitive workflows and turning them into reliable digital systems.</p>
-        </article>
-        <article class="card">
-          <h3>AI-Assisted Verification</h3>
-          <p>Using data and intelligent checks to support faster, more consistent review decisions.</p>
-        </article>
-        <article class="card">
-          <h3>Data Analytics</h3>
-          <p>Helping organisations understand operational patterns, risks, and opportunities through data.</p>
-        </article>
+    <section class="section section-grey" id="products">
+      <div class="container">
+        <p class="section-label mono">PRODUCTS &amp; SERVICES</p>
+        <h2>Three clear ways we help your business</h2>
+        <p class="section-intro">No confusing tiers or jargon. Pick the one that fits, or tell us what you need and we'll shape it with you.</p>
+
+        <div class="product-grid">
+          <article class="card">
+            <div class="card-top"><span class="card-num mono">01</span><span class="badge badge-live mono">Available Now</span></div>
+            <h3>End-to-End Website Builds &amp; Consulting</h3>
+            <p>Tell us what your business needs and we handle everything from design to launch and ongoing updates. Completely flexible to the features you want.</p>
+            <a class="site-card" href="https://www.pu-spamassage.com" target="_blank" rel="noopener noreferrer">
+              <span class="mono site-label">FEATURED LIVE SITE</span>
+              <span class="site-name">PU-SPA Massage</span>
+              <span class="site-url mono">pu-spamassage.com ↗</span>
+            </a>
+          </article>
+
+          <article class="card">
+            <div class="card-top"><span class="card-num mono">02</span><span class="badge badge-dev mono">In Development</span></div>
+            <h3>AI Receipt &amp; Expense Verification Platform</h3>
+            <p>Automated receipt upload, OCR extraction, policy checks by category and limit, Approve / Reject / Manual Review decisions with confidence scores, duplicate detection, and audit trails.</p>
+            <a class="text-link" href="#contact">Request Early Access →</a>
+          </article>
+
+          <article class="card">
+            <div class="card-top"><span class="card-num mono">03</span><span class="badge badge-consult mono">Consulting</span></div>
+            <h3>Practical AI &amp; Process Automation</h3>
+            <p>Tailored workflow automation and data systems built around how your team actually works.</p>
+            <a class="text-link" href="#contact">Discuss your workflow →</a>
+          </article>
+        </div>
       </div>
     </section>
 
-    <section id="focus" class="section split">
-      <div>
-        <p class="section-label">Current MVP</p>
-        <h2>Receipt and expense verification platform.</h2>
-      </div>
-      <div>
-        <p>
-          Our first prototype focuses on helping organisations review expense claims more efficiently.
-          The system aims to extract receipt data, compare it against company rules, identify inconsistencies,
-          and support a clearer approval process.
-        </p>
-        <ul>
-          <li>Receipt upload and data extraction</li>
-          <li>Policy-based claim checking</li>
-          <li>Anomaly and inconsistency flags</li>
-          <li>Audit trail for review decisions</li>
-        </ul>
-      </div>
-    </section>
-
-    <section id="team" class="section">
-      <p class="section-label">Founding team</p>
-      <h2>Built by a small team focused on product, systems, and market validation.</h2>
-      <div class="team-grid">
-        <article class="team-card">
-          <h3>Raden Jovan Aryaputra</h3>
-          <p>Technical Lead / Systems Architecture</p>
-        </article>
-        <article class="team-card">
-          <h3>Andrew Marvelle Tilaar</h3>
-          <p>Business Development / Market Validation</p>
-        </article>
-        <article class="team-card">
-          <h3>Danendra Arya Krisna (Denan)</h3>
-          <p>Systems & Opportunity Analysis</p>
-        </article>
+    <section class="section" id="process">
+      <div class="container">
+        <p class="section-label mono">HOW WE WORK</p>
+        <h2>Simple, flexible, and direct</h2>
+        <p class="section-intro">You work directly with the founders who build your project. No hand-offs.</p>
+        <ol class="steps">
+          <li class="step">
+            <span class="step-num mono">01</span>
+            <h3>Tell us your goals</h3>
+            <p>Share what your business needs. We shape the scope around your goals, not a fixed package.</p>
+          </li>
+          <li class="step">
+            <span class="step-num mono">02</span>
+            <h3>We design &amp; build directly with you</h3>
+            <p>We build and refine together, adding the features and integrations you want as we go.</p>
+          </li>
+          <li class="step">
+            <span class="step-num mono">03</span>
+            <h3>Launch, host &amp; support</h3>
+            <p>We take it live, host it, and keep it updated so you can focus on running your business.</p>
+          </li>
+        </ol>
       </div>
     </section>
 
-    <section id="contact" class="section contact">
-      <p class="section-label">Contact</p>
-      <h2>Interested in testing, partnering, or learning more?</h2>
-      <p>
-        Reach out to the Ever Seen Depth team. We are available by phone,
-        SMS, and WhatsApp.
-      </p>
-      <div class="contact-numbers">
-        <a href="tel:+16175180180" class="primary-button">+1 (617) 518-0180 (Andrew)</a>
-        <a href="tel:+12345678901" class="primary-button">+61 426 478 462 (Raden)</a>
-        <a href="tel:+10987654321" class="primary-button">+62 812-9553-1859 (Denan)</a>
+    <section class="section section-grey" id="team">
+      <div class="container">
+        <p class="section-label mono">FOUNDING TEAM</p>
+        <h2>Built by a small team focused on product, systems, and market validation.</h2>
+        <div class="team-grid">
+          <article class="card team-card">
+            <span class="avatar mono" aria-hidden="true">RA</span>
+            <h3>Raden Jovan Aryaputra</h3>
+            <p>Technical Lead / Systems Architecture</p>
+          </article>
+          <article class="card team-card">
+            <span class="avatar mono" aria-hidden="true">AT</span>
+            <h3>Andrew Marvelle Tilaar</h3>
+            <p>Business Development / Market Validation</p>
+          </article>
+          <article class="card team-card">
+            <span class="avatar mono" aria-hidden="true">DK</span>
+            <h3>Danendra Arya Krisna (Denan)</h3>
+            <p>Systems &amp; Opportunity Analysis</p>
+          </article>
+        </div>
       </div>
-      <p class="small-note">
-        Available on SMS and WhatsApp for quick coordination.
-      </p>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <p class="section-label mono">CONTACT</p>
+        <h2>Tell us what your business needs.</h2>
+        <p class="section-intro">Reach out to the Ever Seen Depth team. We are available by phone, SMS, and WhatsApp.</p>
+        <div class="contact-grid">
+          <a class="contact-card" href="tel:+61426478462">
+            <span class="contact-name">Raden Jovan Aryaputra</span>
+            <span class="contact-role mono">TECHNICAL LEAD</span>
+            <span class="contact-number">+61 426 478 462</span>
+          </a>
+          <a class="contact-card" href="tel:+16176698565">
+            <span class="contact-name">Andrew Marvelle Tilaar</span>
+            <span class="contact-role mono">BUSINESS DEVELOPMENT</span>
+            <span class="contact-number">+1 (617) 669-8565</span>
+          </a>
+          <a class="contact-card" href="tel:+6281295531859">
+            <span class="contact-name">Danendra Arya Krisna (Denan)</span>
+            <span class="contact-role mono">SYSTEMS &amp; OPPORTUNITY ANALYSIS</span>
+            <span class="contact-number">+62 812-9553-1859</span>
+          </a>
+        </div>
+        <p class="small-note mono">Available on SMS and WhatsApp for quick coordination.</p>
+      </div>
     </section>
   </main>
 
-  <footer>
-    <p>© 2026 Ever Seen Depth. All rights reserved.</p>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="Ever Seen Depth home">
+          <img src="assets/logo.png" alt="" class="brand-logo" width="34" height="40" />
+          <span class="brand-name">Ever Seen Depth</span>
+        </a>
+        <p>Practical AI and custom websites that help your business grow with AI.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="#products">Products</a>
+        <a href="#process">How We Work</a>
+        <a href="#team">Team</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <div class="container footer-bottom mono">© 2026 Ever Seen Depth. All rights reserved.</div>
   </footer>
+  <script src="script.js"></script>
 </body>
 </html>
